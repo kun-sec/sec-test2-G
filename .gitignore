@@ -1,0 +1,4 @@
+# Intentionally minimal for Glodon leak-detection PoC.
+# Do NOT add the test cases to .gitignore, because they must be committed.
+.DS_Store
+__pycache__/

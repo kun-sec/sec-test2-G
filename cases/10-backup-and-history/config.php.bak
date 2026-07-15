@@ -1,0 +1,6 @@
+<?php
+// Glodon synthetic leak case 10
+$db_host = "192.0.2.20";
+$db_user = "glodon_backup_test";
+$db_pass = "Glodon_Fake_Backup_Password_2026!";
+?>

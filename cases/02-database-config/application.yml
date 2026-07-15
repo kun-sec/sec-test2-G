@@ -1,0 +1,8 @@
+# Glodon synthetic leak case 02
+spring:
+  application:
+    name: Glodon-Leak-Test
+  datasource:
+    url: jdbc:postgresql://192.0.2.10:5432/glodon_test
+    username: glodon_demo_user
+    password: Glodon_Fake_DB_Password_2026!

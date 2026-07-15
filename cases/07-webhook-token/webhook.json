@@ -1,0 +1,6 @@
+{
+  "project": "Glodon-Leak-Test",
+  "webhook_url": "https://hooks.example.invalid/services/Glodon/Fake/Webhook",
+  "token": "glodon_webhook_token_FAKE_0000000000",
+  "enabled": false
+}

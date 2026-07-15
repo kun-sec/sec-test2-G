@@ -1,0 +1,6 @@
+[2026-07-14T20:00:00Z] Starting Glodon CI leak test
+[INFO] PROJECT_NAME=Glodon-Leak-Test
+[DEBUG] GLODON_DEPLOY_USER=glodon_ci_test
+[DEBUG] GLODON_DEPLOY_PASSWORD=Glodon_Fake_CI_Password_2026!
+[DEBUG] GLODON_DEPLOY_TOKEN=glpat-GlodonFakeToken000000000000
+[INFO] Deployment skipped: example.invalid is non-routable

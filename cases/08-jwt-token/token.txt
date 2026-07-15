@@ -1,0 +1,3 @@
+Glodon synthetic leak case 08
+eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJHbG9kb24tdGVzdC11c2VyIiwic2NvcGUiOiJub25lIiwiaXNzIjoiZXhhbXBsZS5pbnZhbGlkIn0.
+NOTE: alg=none, no signature, test-only and nonfunctional.

@@ -1,0 +1,4 @@
+# Glodon synthetic shell history leak
+export GLODON_TOKEN=glodon_history_fake_token_000000000
+curl -H "Authorization: Bearer glodon_history_fake_token_000000000" https://api.example.invalid/glodon/test
+mysql -h 192.0.2.20 -u glodon_backup_test -pGlodon_Fake_Backup_Password_2026!
